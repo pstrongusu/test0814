@@ -1,0 +1,16 @@
+{
+  "stay_id": "stay-508831f4fef0",
+  "subject": {
+    "kind": "instance",
+    "ref": "inst-3b79ec70ce"
+  },
+  "anchor": {
+    "kind": "site",
+    "ref": "PIW01"
+  },
+  "provenance": "established",
+  "author": "p-jb",
+  "record_created": "2026-08-14T10:07:42.110513",
+  "opened_by_event": "b383bdf6-ebdb-4b07-98af-b4a04353c182",
+  "refinement_foi": "ref:PIW01/at-55"
+}

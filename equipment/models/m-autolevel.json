@@ -1,0 +1,15 @@
+{
+  "model_id": "m-autolevel",
+  "model": "AutoLevel 24x",
+  "manufacturer": "—",
+  "categories": [
+    "autolevel"
+  ],
+  "deployable": false,
+  "observes": [
+    {
+      "op": "op:rod_reading",
+      "unit": "u:m"
+    }
+  ]
+}

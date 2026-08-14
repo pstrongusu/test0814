@@ -1,0 +1,68 @@
+{
+  "kind": "ops_registry",
+  "ops": [
+    {
+      "op_id": "op:gage_height",
+      "name": "Gage height",
+      "definition": "The water level with regard to an arbitrary gage datum (also see Water depth for comparison). A length read against a graduated reference (stage plate, staff gauge, survey rod).",
+      "datatype": "scalar",
+      "valid_units": [
+        "u:m",
+        "u:cm",
+        "u:mm",
+        "u:ft"
+      ],
+      "known_as": {
+        "hydroserver": "Gage height",
+        "variable_name": "Stage"
+      }
+    },
+    {
+      "op_id": "op:elevation",
+      "name": "Elevation",
+      "definition": "Height relative to a named vertical datum (e.g. NAVD88). The world-fact that WSE and surveyed marks are expressed in.",
+      "datatype": "scalar",
+      "valid_units": [
+        "u:m",
+        "u:ft"
+      ],
+      "known_as": {}
+    },
+    {
+      "op_id": "op:pressure",
+      "name": "Pressure",
+      "definition": "Force per unit area. What a pressure transducer observes, whatever unit its logger delivers.",
+      "datatype": "scalar",
+      "valid_units": [
+        "u:kpa",
+        "u:cm_h2o"
+      ],
+      "known_as": {
+        "legacy": "plate_length"
+      }
+    },
+    {
+      "op_id": "op:length",
+      "name": "Length",
+      "definition": "Linear extent of an object (plate length, cable length).",
+      "datatype": "scalar",
+      "valid_units": [
+        "u:m",
+        "u:cm",
+        "u:ft"
+      ],
+      "known_as": {}
+    },
+    {
+      "op_id": "op:rod_reading",
+      "name": "Rod reading",
+      "definition": "Reading on a leveling rod through the instrument — the raw atom of a level survey.",
+      "datatype": "scalar",
+      "valid_units": [
+        "u:m",
+        "u:ft"
+      ],
+      "known_as": {}
+    }
+  ]
+}

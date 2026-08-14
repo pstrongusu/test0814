@@ -1,0 +1,16 @@
+{
+  "stay_id": "stay-47e0748c2d71",
+  "subject": {
+    "kind": "instance",
+    "ref": "inst-sp04"
+  },
+  "anchor": {
+    "kind": "site",
+    "ref": "PIW01"
+  },
+  "provenance": "established",
+  "author": "seed",
+  "record_created": "2026-08-13T16:03:25.803804",
+  "opened_by_event": "231ac419-6298-4cb3-84e4-ad3b726ac072",
+  "refinement_foi": "ref:PIW01/at-SP-04"
+}

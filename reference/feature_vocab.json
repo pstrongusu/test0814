@@ -1,0 +1,33 @@
+{
+  "kind": "feature_vocab_registry",
+  "feature_vocab": [
+    {
+      "feature_id": "point",
+      "name": "Point (generic)"
+    },
+    {
+      "feature_id": "water_surface",
+      "name": "Water surface"
+    },
+    {
+      "feature_id": "pool",
+      "name": "Pool"
+    },
+    {
+      "feature_id": "riffle",
+      "name": "Riffle"
+    },
+    {
+      "feature_id": "left_bank",
+      "name": "Left bank"
+    },
+    {
+      "feature_id": "right_bank",
+      "name": "Right bank"
+    },
+    {
+      "feature_id": "cross_section",
+      "name": "Cross-section"
+    }
+  ]
+}

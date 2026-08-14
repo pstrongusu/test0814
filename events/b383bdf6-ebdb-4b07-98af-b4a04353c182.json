@@ -1,0 +1,25 @@
+{
+  "notebook_line": "2026-08-14  10:07  p-jb — deployed Std Stage Plate (SN 55) at PIW01",
+  "occurred_at": "2026-08-14T10:07:42",
+  "tz": "MDT",
+  "author": "p-jb",
+  "event_type": "placement",
+  "act": "deploy",
+  "subject": {
+    "kind": "instance",
+    "ref": "inst-3b79ec70ce"
+  },
+  "anchor": {
+    "kind": "site",
+    "ref": "PIW01"
+  },
+  "note": "",
+  "identity_status": "confirmed",
+  "read_serial": "55",
+  "expected_serial": "55",
+  "visit_id": "20260814-PIW01-8033a1556e",
+  "stay_id": "stay-508831f4fef0",
+  "source": "field",
+  "record_created": "2026-08-14T10:07:42.105843",
+  "event_id": "b383bdf6-ebdb-4b07-98af-b4a04353c182"
+}

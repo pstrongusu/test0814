@@ -1,0 +1,27 @@
+{
+  "model_id": "m-rod",
+  "model": "Fiberglass Grade Rod",
+  "manufacturer": "—",
+  "categories": [
+    "grade_rod"
+  ],
+  "deployable": false,
+  "attribute_schema": [
+    {
+      "key": "length",
+      "datatype": "number",
+      "units": "m",
+      "level": "model"
+    },
+    {
+      "key": "graduation",
+      "datatype": "number",
+      "units": "m",
+      "level": "model"
+    }
+  ],
+  "attribute_values": {
+    "length": 7.6,
+    "graduation": 0.01
+  }
+}

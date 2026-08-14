@@ -1,0 +1,49 @@
+{
+  "kind": "units_registry",
+  "units": [
+    {
+      "unit_id": "u:m",
+      "name": "meter",
+      "symbol": "m",
+      "dimension": "length",
+      "to_base": 1.0,
+      "base": true
+    },
+    {
+      "unit_id": "u:cm",
+      "name": "centimeter",
+      "symbol": "cm",
+      "dimension": "length",
+      "to_base": 0.01
+    },
+    {
+      "unit_id": "u:mm",
+      "name": "millimeter",
+      "symbol": "mm",
+      "dimension": "length",
+      "to_base": 0.001
+    },
+    {
+      "unit_id": "u:ft",
+      "name": "foot",
+      "symbol": "ft",
+      "dimension": "length",
+      "to_base": 0.3048
+    },
+    {
+      "unit_id": "u:kpa",
+      "name": "kilopascal",
+      "symbol": "kPa",
+      "dimension": "pressure",
+      "to_base": 1.0,
+      "base": true
+    },
+    {
+      "unit_id": "u:cm_h2o",
+      "name": "centimeter of water",
+      "symbol": "cmH2O",
+      "dimension": "pressure",
+      "to_base": 0.0980665
+    }
+  ]
+}

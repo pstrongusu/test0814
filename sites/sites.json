@@ -1,0 +1,9 @@
+{
+  "sites": [
+    {
+      "site_code": "PIW01",
+      "name": "PIW01 (seeded)",
+      "active": true
+    }
+  ]
+}

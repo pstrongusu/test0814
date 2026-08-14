@@ -1,0 +1,74 @@
+{
+  "kind": "attribute_keys_registry",
+  "attribute_keys": [
+    {
+      "attr_id": "attr:BSPE",
+      "name": "Bottom of Stage Plate Elevation",
+      "definition": "Surveyed elevation of the plate's zero graduation, relative to the site datum. A standing fact about the INSTALLATION (stay-level).",
+      "measures": "op:elevation",
+      "level_hint": "stay",
+      "apparatus_witnessable": false,
+      "known_as": {}
+    },
+    {
+      "attr_id": "attr:elevation",
+      "name": "Elevation",
+      "definition": "Standing elevation of the installation relative to the datum (monuments, benchmarks). Relative validation: every survey that closes through it. Absolute: a GPS occupation.",
+      "measures": "op:elevation",
+      "level_hint": "stay",
+      "apparatus_witnessable": false,
+      "known_as": {}
+    },
+    {
+      "attr_id": "attr:graduation",
+      "name": "Graduation",
+      "definition": "Smallest marked interval of a graduated thing — rods, plates, dipsticks. Consumed as reading uncertainty (±graduation).",
+      "measures": "op:length",
+      "level_hint": "model",
+      "apparatus_witnessable": false,
+      "known_as": {}
+    },
+    {
+      "attr_id": "attr:length",
+      "name": "Length",
+      "definition": "Physical length of the thing — plates (TOSP to zero; consumed by pol:bspe_from_survey), rods, dipsticks. Many things have length.",
+      "measures": "op:length",
+      "level_hint": "instance",
+      "apparatus_witnessable": false,
+      "known_as": {}
+    },
+    {
+      "attr_id": "attr:config_multiplier_offset",
+      "name": "Config: multiplier/offset",
+      "definition": "Sensor output scaling pair as configured.",
+      "datatype": "list",
+      "level_hint": "instance",
+      "apparatus_witnessable": true,
+      "known_as": {
+        "campbell": "Multiplier/Offset"
+      }
+    },
+    {
+      "attr_id": "attr:prog_signature",
+      "name": "Program signature",
+      "definition": "Vendor signature over the logger program SOURCE text. Knowable only by interrogation.",
+      "datatype": "scalar",
+      "level_hint": "instance",
+      "apparatus_witnessable": true,
+      "known_as": {
+        "campbell": "ProgSignature"
+      }
+    },
+    {
+      "attr_id": "attr:run_signature",
+      "name": "Run signature",
+      "definition": "Vendor signature over the COMPILED binary. The Prog/Run PAIR discriminates source-vs-build.",
+      "datatype": "scalar",
+      "level_hint": "instance",
+      "apparatus_witnessable": true,
+      "known_as": {
+        "campbell": "RunSignature"
+      }
+    }
+  ]
+}

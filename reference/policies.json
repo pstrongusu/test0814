@@ -1,0 +1,76 @@
+{
+  "kind": "policies_registry",
+  "policies": [
+    {
+      "policy_id": "pol:wse_from_plate",
+      "version": 1,
+      "name": "WSE from stage plate",
+      "produces": "dq:wse",
+      "consumes": [
+        "op:gage_height",
+        "attr:BSPE"
+      ],
+      "prose": "WSE = BSPE + reading (unit-aligned). The reading is the raw gage-height result; BSPE is the plate stay's surveyed datum, cited by assertion id and FROZEN in inputs.",
+      "implementation": "internal"
+    },
+    {
+      "policy_id": "pol:level_hi",
+      "version": "v1",
+      "name": "Instrument height",
+      "produces": "dq:elevation",
+      "consumes": [
+        "dq:elevation",
+        "op:rod_reading"
+      ],
+      "prose": "HI = elevation(standpoint) + backsight.",
+      "implementation": "internal"
+    },
+    {
+      "policy_id": "pol:level_elevation",
+      "version": "v1",
+      "name": "Elevation by level",
+      "produces": "dq:elevation",
+      "consumes": [
+        "dq:elevation",
+        "op:rod_reading"
+      ],
+      "prose": "elev(X) = HI − reading onto X.",
+      "implementation": "internal"
+    },
+    {
+      "policy_id": "pol:level_closure",
+      "version": "v1",
+      "name": "Loop closure",
+      "produces": "dq:closure",
+      "consumes": [
+        "dq:elevation"
+      ],
+      "prose": "misclose = derived elev(start) − known elev(start).",
+      "implementation": "internal"
+    },
+    {
+      "policy_id": "pol:wse_from_survey",
+      "version": "v1",
+      "name": "WSE by level survey",
+      "produces": "dq:wse",
+      "consumes": [
+        "dq:elevation",
+        "op:rod_reading"
+      ],
+      "prose": "WSE = HI − reading onto .../water_surface. The SECOND producer of dq:wse. Headline is display, never consumption.",
+      "implementation": "internal"
+    },
+    {
+      "policy_id": "pol:bspe_from_survey",
+      "version": "v1",
+      "name": "BSPE from survey",
+      "produces": "attr:BSPE",
+      "consumes": [
+        "dq:elevation",
+        "attr:plate_length"
+      ],
+      "prose": "BSPE = elev(TOSP) − plate length; the produced assertion FREEZES both inputs (install-stage-plate keystone).",
+      "implementation": "internal"
+    }
+  ]
+}

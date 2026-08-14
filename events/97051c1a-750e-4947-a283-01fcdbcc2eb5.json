@@ -1,0 +1,23 @@
+{
+  "notebook_line": "2026-05-01  09:10  seed — deployed Survey Monument (SN BM2-FT) at PIW01",
+  "occurred_at": "2026-05-01T09:10",
+  "tz": "MDT",
+  "author": "seed",
+  "event_type": "placement",
+  "act": "deploy",
+  "subject": {
+    "kind": "instance",
+    "ref": "i-bm2"
+  },
+  "instance_id": "i-bm2",
+  "anchor": {
+    "kind": "site",
+    "ref": "PIW01"
+  },
+  "note": "",
+  "visit_id": "seed-visit",
+  "stay_id": "stay-12d7f333529c",
+  "source": "field",
+  "record_created": "2026-08-13T16:03:25.951199",
+  "event_id": "97051c1a-750e-4947-a283-01fcdbcc2eb5"
+}

@@ -1,0 +1,18 @@
+{
+  "model_id": "m-monument",
+  "model": "Survey Monument",
+  "manufacturer": "—",
+  "categories": [
+    "reference"
+  ],
+  "deployable": true,
+  "serves_as_reference_for": [
+    "op:elevation"
+  ],
+  "attribute_schema": [
+    {
+      "attr": "attr:elevation",
+      "level": "stay"
+    }
+  ]
+}

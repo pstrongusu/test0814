@@ -1,0 +1,18 @@
+{
+  "notebook_line": "2026-08-14  10:04  registration — asserted graduation of Std Stage Plate (SN 55) = 0.002 m (declared) — \"nominal from model m-stage-plate at registration\"",
+  "occurred_at": "2026-08-14T10:04",
+  "tz": "MDT",
+  "author": "registration",
+  "event_type": "attribute_assertion",
+  "subject": {
+    "kind": "instance",
+    "ref": "inst-3b79ec70ce"
+  },
+  "note": "nominal from model m-stage-plate at registration",
+  "key": "graduation",
+  "value": 0.002,
+  "unit": "u:m",
+  "source": "declared",
+  "record_created": "2026-08-14T10:04:48.128427",
+  "event_id": "a246b0325a534b6392ea09a9a22a6e4c"
+}

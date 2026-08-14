@@ -1,0 +1,18 @@
+{
+  "notebook_line": "2026-05-01  10:00  seed — asserted elevation of stay-e02f5ac69f81 = 1845.0 m (surveyed) — \"seeded datum elevation\"",
+  "occurred_at": "2026-05-01T10:00",
+  "tz": "MDT",
+  "author": "seed",
+  "event_type": "attribute_assertion",
+  "subject": {
+    "kind": "stay",
+    "ref": "stay-e02f5ac69f81"
+  },
+  "note": "seeded datum elevation",
+  "key": "elevation",
+  "value": 1845.0,
+  "unit": "u:m",
+  "source": "surveyed",
+  "record_created": "2026-08-13T16:03:25.922346",
+  "event_id": "e4732c8c1e9543b1ac44d9ca839ada9f"
+}

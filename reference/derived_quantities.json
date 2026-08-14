@@ -1,0 +1,35 @@
+{
+  "kind": "derived_quantities_registry",
+  "derived_quantities": [
+    {
+      "dq_id": "dq:wse",
+      "name": "WSE",
+      "op": "op:elevation",
+      "prose": "Water surface elevation: a derived elevation, produced by a policy from a gage-height reading and a surveyed datum (e.g. WSE = BSPE + reading). Producing policies are found by query over policy declarations, never listed here."
+    },
+    {
+      "dq_id": "dq:discharge",
+      "name": "Discharge",
+      "op": "op:discharge",
+      "prose": "Volumetric flow. Produced variously (midsection method, ADCP vendor software as an external-artifact policy); each derived result cites the policy that actually produced it."
+    },
+    {
+      "dq_id": "dq:rating_residual",
+      "name": "Rating residual",
+      "op": "op:discharge",
+      "prose": "The field check's finding: measured discharge minus the active rating's predicted discharge at the observed gage height. First-class, citable — the residual IS the finding."
+    },
+    {
+      "dq_id": "dq:elevation",
+      "name": "Elevation",
+      "op": "op:elevation",
+      "prose": "A derived elevation relative to the datum (survey chains)."
+    },
+    {
+      "dq_id": "dq:closure",
+      "name": "Survey closure",
+      "op": "op:elevation",
+      "prose": "Misclose of a level loop — derived; TOLERANCE CHECK is derivable, never stored; no adjustment in v1 (D4)."
+    }
+  ]
+}

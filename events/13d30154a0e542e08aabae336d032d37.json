@@ -1,0 +1,18 @@
+{
+  "notebook_line": "2026-08-14  10:04  registration — asserted length of Std Stage Plate (SN 55) = 1.0 m (declared) — \"nominal from model m-stage-plate at registration\"",
+  "occurred_at": "2026-08-14T10:04",
+  "tz": "MDT",
+  "author": "registration",
+  "event_type": "attribute_assertion",
+  "subject": {
+    "kind": "instance",
+    "ref": "inst-3b79ec70ce"
+  },
+  "note": "nominal from model m-stage-plate at registration",
+  "key": "length",
+  "value": 1.0,
+  "unit": "u:m",
+  "source": "declared",
+  "record_created": "2026-08-14T10:04:48.124253",
+  "event_id": "13d30154a0e542e08aabae336d032d37"
+}

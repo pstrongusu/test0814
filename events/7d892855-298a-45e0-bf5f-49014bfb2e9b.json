@@ -1,0 +1,23 @@
+{
+  "notebook_line": "2026-05-01  09:20  seed — deployed Survey Monument (SN BM-X) at PIW01",
+  "occurred_at": "2026-05-01T09:20",
+  "tz": "MDT",
+  "author": "seed",
+  "event_type": "placement",
+  "act": "deploy",
+  "subject": {
+    "kind": "instance",
+    "ref": "i-bmx"
+  },
+  "instance_id": "i-bmx",
+  "anchor": {
+    "kind": "site",
+    "ref": "PIW01"
+  },
+  "note": "",
+  "visit_id": "seed-visit",
+  "stay_id": "stay-d99cc059c6cd",
+  "source": "field",
+  "record_created": "2026-08-13T16:03:25.986153",
+  "event_id": "7d892855-298a-45e0-bf5f-49014bfb2e9b"
+}

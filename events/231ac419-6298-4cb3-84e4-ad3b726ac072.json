@@ -1,0 +1,23 @@
+{
+  "notebook_line": "2026-05-12  09:30  seed — deployed Std Stage Plate (SN SP-04) at PIW01 — \"seeded for the tablet session\"",
+  "occurred_at": "2026-05-12T09:30",
+  "tz": "MDT",
+  "author": "seed",
+  "event_type": "placement",
+  "act": "deploy",
+  "subject": {
+    "kind": "instance",
+    "ref": "inst-sp04"
+  },
+  "instance_id": "inst-sp04",
+  "anchor": {
+    "kind": "site",
+    "ref": "PIW01"
+  },
+  "note": "seeded for the tablet session",
+  "visit_id": "seed-visit",
+  "stay_id": "stay-47e0748c2d71",
+  "source": "field",
+  "record_created": "2026-08-13T16:03:25.803804",
+  "event_id": "231ac419-6298-4cb3-84e4-ad3b726ac072"
+}

@@ -1,0 +1,18 @@
+{
+  "notebook_line": "2026-05-01  10:10  seed — asserted elevation of stay-12d7f333529c = 6053.0 ft (surveyed) — \"seeded datum elevation (feet)\"",
+  "occurred_at": "2026-05-01T10:10",
+  "tz": "MDT",
+  "author": "seed",
+  "event_type": "attribute_assertion",
+  "subject": {
+    "kind": "stay",
+    "ref": "stay-12d7f333529c"
+  },
+  "note": "seeded datum elevation (feet)",
+  "key": "elevation",
+  "value": 6053.0,
+  "unit": "u:ft",
+  "source": "surveyed",
+  "record_created": "2026-08-13T16:03:25.961808",
+  "event_id": "c148a207ea0446faadc6e488e19838b4"
+}

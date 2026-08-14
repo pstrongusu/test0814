@@ -1,0 +1,25 @@
+{
+  "kind": "foi_targets_registry",
+  "foi_targets": [
+    {
+      "target_id": "tosp",
+      "name": "Top of stage plate"
+    },
+    {
+      "target_id": "cap",
+      "name": "Monument cap"
+    },
+    {
+      "target_id": "water_surface",
+      "name": "Water surface"
+    },
+    {
+      "target_id": "ground",
+      "name": "Ground"
+    },
+    {
+      "target_id": "pt",
+      "name": "Turning point"
+    }
+  ]
+}

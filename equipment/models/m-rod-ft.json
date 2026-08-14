@@ -1,0 +1,27 @@
+{
+  "model_id": "m-rod-ft",
+  "model": "Ft Grade Rod",
+  "manufacturer": "—",
+  "categories": [
+    "grade_rod"
+  ],
+  "deployable": false,
+  "attribute_schema": [
+    {
+      "key": "length",
+      "datatype": "number",
+      "units": "ft",
+      "level": "model"
+    },
+    {
+      "key": "graduation",
+      "datatype": "number",
+      "units": "ft",
+      "level": "model"
+    }
+  ],
+  "attribute_values": {
+    "length": 25.0,
+    "graduation": 0.01
+  }
+}

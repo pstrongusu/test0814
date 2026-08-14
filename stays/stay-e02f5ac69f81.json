@@ -1,0 +1,16 @@
+{
+  "stay_id": "stay-e02f5ac69f81",
+  "subject": {
+    "kind": "instance",
+    "ref": "i-bm1"
+  },
+  "anchor": {
+    "kind": "site",
+    "ref": "PIW01"
+  },
+  "provenance": "established",
+  "author": "seed",
+  "record_created": "2026-08-13T16:03:25.875012",
+  "opened_by_event": "b20c2e0f-0808-4578-9308-44771d4c9fb7",
+  "refinement_foi": "ref:PIW01/at-BM1"
+}

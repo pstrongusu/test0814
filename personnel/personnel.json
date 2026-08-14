@@ -1,0 +1,16 @@
+{
+  "personnel": [
+    {
+      "id": "p-jb",
+      "name": "J. Brahney",
+      "initials": "JB",
+      "status": "active"
+    },
+    {
+      "id": "p-ro",
+      "name": "R. Odperson",
+      "initials": "RO",
+      "status": "active"
+    }
+  ]
+}

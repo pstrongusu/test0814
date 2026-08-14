@@ -1,0 +1,42 @@
+{
+  "model_id": "m-stage-plate",
+  "model": "Std Stage Plate",
+  "manufacturer": "generic",
+  "categories": [
+    "reference"
+  ],
+  "deployable": true,
+  "attribute_schema": [
+    {
+      "attr": "attr:BSPE",
+      "level": "stay",
+      "units": "u:m"
+    },
+    {
+      "key": "length",
+      "datatype": "number",
+      "units": "m",
+      "level": "model"
+    },
+    {
+      "key": "graduation",
+      "datatype": "number",
+      "units": "m",
+      "level": "model"
+    }
+  ],
+  "observes": [
+    {
+      "op": "op:gage_height",
+      "unit": "u:m"
+    }
+  ],
+  "attribute_values": {
+    "length": 1.0,
+    "graduation": 0.002
+  },
+  "targets": [
+    "tosp",
+    "ground"
+  ]
+}
